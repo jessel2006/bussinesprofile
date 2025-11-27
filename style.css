@@ -1,0 +1,43 @@
+}
+body{
+   font-family: Arial, sans-serif; 
+   margin: 1; 
+   padding: 0; 
+ }
+ .header {
+   text-align: center; 
+   padding: 20px; 
+   background: rgb(241, 22, 172);
+ }
+ .header-image {
+   width: 500px; 
+   height: 400; 
+   border-radius: 100%; 
+ }
+ .name {
+   color: #333; 
+   margin-top: 10px; 
+ }   
+ .Description,
+ .Services,
+ .Contact,
+ footer {
+   max-width: 800px; 
+   margin: 0 auto; 
+   padding: 0 20px;
+ }
+ .Description p:first-child,
+ .Services p:first-child,
+ .Contact p:first-child {
+   text-align: center; 
+   padding: 10px; 
+   border-radius: 5px; 
+   font-weight: bold; 
+   color: #333; 
+ }
+ footer {
+   text-align: center; 
+   padding: 15px; 
+   margin-top: 20px; 
+   background-color: #23e6dc; 
+ }
